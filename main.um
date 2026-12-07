@@ -131,6 +131,8 @@ fn init*() {
                                     gui.label("Exaggeration", {centerX: true, centerY: true})
                                     gui.textBox(&exaggerationTextBox)
                                 }
+
+                            default:
                         }
                     }
                 }
@@ -197,6 +199,8 @@ fn init*() {
                         ed.displacementExaggeration = exaggeration
                     }
                 }
+
+            default:
         }
 
         // Process mouse input

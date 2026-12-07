@@ -301,7 +301,9 @@ fn (ed: ^Editor) endCmd*() {
                 } else {
                     ed.deleteSelectedPoint()
                 }
-            }            
+            }
+
+        default:            
     }
 
     ed.selectedPt = -1
@@ -322,7 +324,9 @@ fn (ed: ^Editor) startCmd*(cmd: Cmd) {
 
         case .CLEAR:
             ed^ = Editor{}
-            ed.init() 
+            ed.init()
+
+        default: 
     } 
 }
 
@@ -364,7 +368,9 @@ fn (ed: ^Editor) processLeftClick*(pos: th::Vf2) {
             }
 
         case .EDIT_POINT, .DELETE_POINT: 
-            ed.selectedPt = ed.findPoint(worldPos)                           
+            ed.selectedPt = ed.findPoint(worldPos) 
+
+        default:                          
     }
 }
 
